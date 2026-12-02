@@ -42,9 +42,14 @@ thunderstore:
       label: "Skins"
     ai-generated:
       label: "AI Generated"
+    translation:
+      label: "Translation"
   sections:
     mods:
-      name: "Mods"
+      name: "Mods (excluding AI)"
+      excludeCategories: ["modpacks","soundpacks","ai-generated"]
+    mods-including-ai:
+      name: "Mods (including AI)"
       excludeCategories: ["modpacks","soundpacks"]
     soundpacks:
       name: "Sound Packs"

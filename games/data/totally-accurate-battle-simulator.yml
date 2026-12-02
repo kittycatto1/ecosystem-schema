@@ -63,3 +63,52 @@ r2modman:
         subRoutes: []
         isDefaultLocation: false
     relativeFileExclusions: null
+thunderstore:
+  displayName: "Totally Accurate Battle Simulator"
+  listed: true
+  meta:
+    icon: "totally-accurate-battle-simulator/totally-accurate-battle-simulator-icon-192x192.webp"
+    cover: "totally-accurate-battle-simulator/totally-accurate-battle-simulator-cover-360x480.webp"
+    background: "totally-accurate-battle-simulator/totally-accurate-battle-simulator-bg-1920x1080.webp"
+    hero: "totally-accurate-battle-simulator/totally-accurate-battle-simulator-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    units:
+      label: "Units"
+    factions:
+      label: "Factions"
+    tweaks:
+      label: "Tweaks"
+    utils:
+      label: "Utils"
+    maps:
+      label: "Maps"
+    ai-generated:
+      label: "AI Generated"
+    dev-tools:
+      label: "Developer Tools"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+    libraries:
+      name: "Dev Tools and Libraries"
+      requireCategories:
+        - "libraries"
+        - "dev-tools"
+  discordUrl: "https://discord.gg/nmPYUsXFTz"
+  shortDescription: "Be the leader of wobblers from ancient lands, spooky places, and fantasy worlds. Watch them fight in simulations made with the wobbliest physics system ever created, make your own wobblers in the unit creator and send your army off to fight your friends in multiplayer."
