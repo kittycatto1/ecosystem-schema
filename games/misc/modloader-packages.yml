@@ -316,3 +316,6 @@
 - packageId: "Yakari-BepInExPack_SWYF"
   rootFolder: "BepInExPack_SWYF"
   loader: "bepinex"
+- packageId: "TrustYourGut_Modding-BepInExPack_TrustYourGut"
+  rootFolder: "BepInExPack"
+  loader: "bepinex"
