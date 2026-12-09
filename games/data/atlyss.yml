@@ -47,7 +47,13 @@ thunderstore:
       label: "Tweaks"
   sections:
     mods:
-      name: "Mods"
+      name: "Mods (excluding AI)"
+      excludeCategories:
+        - "ai-generated"
+        - "modpacks"
+        - "bundles"
+    mods-including-ai:
+      name: "Mods (including AI)"
       excludeCategories:
         - "modpacks"
         - "bundles"
