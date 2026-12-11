@@ -47,13 +47,35 @@ thunderstore:
       label: "Tweaks"
   sections:
     mods:
-      name: "Mods (excluding AI)"
+      name: "Mods"
+      requireCategories:
+        - "mods"
+        - "libraries"
       excludeCategories:
         - "ai-generated"
         - "modpacks"
         - "bundles"
-    mods-including-ai:
-      name: "Mods (including AI)"
+    "content-packs"
+      name: "Content Packs"
+      requireCategories:
+        - "assets"
+        - "audio"
+        - "customisation"
+        - "items"
+        - "emotes"
+        - "quests"
+        - "maps"
+        - "languages"
+      excludeCategories:
+        - "mods"
+        - "libraries"
+        - "ai-generated"
+        - "modpacks"
+        - "bundles"
+    ai-generated:
+      name: "AI Generated Content"
+      requireCategories:
+        - "ai-generated"
       excludeCategories:
         - "modpacks"
         - "bundles"
@@ -61,9 +83,6 @@ thunderstore:
       name: "Modpacks"
       requireCategories:
         - "modpacks"
-    bundles:
-      name: "Bundles"
-      requireCategories:
         - "bundles"
   wikiUrl: "https://github.com/AtlyssModding/ATLYSS-Modding-Resources"
   discordUrl: "https://discord.gg/hQceRJ7pEW"
